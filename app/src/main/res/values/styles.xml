@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.UPISoundbox" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:statusBarColor">#05070E</item>
+        <item name="android:navigationBarColor">#05070E</item>
+        <item name="colorPrimary">#00E5A0</item>
+        <item name="colorSecondary">#00C2FF</item>
+        <item name="android:windowBackground">#05070E</item>
+    </style>
+</resources>
